@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+env/
+
+# Datos de salida
+*.csv
+*.xlsx
+*.docx
+*.doc
+
+# Base de datos
+*.db
+
+# Secretos
+.env
